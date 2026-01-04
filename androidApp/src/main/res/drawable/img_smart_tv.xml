@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- TV Frame/Bezel -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M10,15 L190,15 Q195,15 195,20 L195,115 Q195,120 190,120 L10,120 Q5,120 5,115 L5,20 Q5,15 10,15 Z" />
+
+    <!-- Screen -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M15,22 L185,22 L185,112 L15,112 Z" />
+
+    <!-- Screen gradient/reflection -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M15,22 L185,22 L185,60 L15,80 Z" />
+
+    <!-- Screen content - abstract landscape -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M15,90 Q60,70 100,85 Q140,100 185,80 L185,112 L15,112 Z" />
+
+    <!-- Sun -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M150,40 m-15,0 a15,15 0,1 1,30 0 a15,15 0,1 1,-30 0" />
+
+    <!-- Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,45 Q45,35 55,35 Q60,25 75,30 Q85,25 90,35 Q100,35 95,45 Z" />
+
+    <!-- Stand neck -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M90,120 L110,120 L108,135 L92,135 Z" />
+
+    <!-- Stand base -->
+    <path
+        android:fillColor="#616161"
+        android:pathData="M70,135 L130,135 Q135,135 135,138 L135,142 Q135,145 130,145 L70,145 Q65,145 65,142 L65,138 Q65,135 70,135 Z" />
+
+    <!-- Power LED -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,116 m-2,0 a2,2 0,1 1,4 0 a2,2 0,1 1,-4 0" />
+
+    <!-- Brand logo area -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M85,116 L95,116 L95,118 L85,118 Z" />
+</vector>

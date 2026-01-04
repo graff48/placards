@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- Base -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M50,130 L150,130 L155,140 L45,140 Z" />
+
+    <!-- Bowl -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M60,90 Q60,130 100,130 Q140,130 140,90 L135,85 Q135,120 100,120 Q65,120 65,85 Z" />
+
+    <!-- Bowl rim highlight -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M60,90 L65,85 L135,85 L140,90 Z" />
+
+    <!-- Motor head -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M70,25 L130,25 Q145,25 145,40 L145,75 Q145,85 135,85 L65,85 Q55,85 55,75 L55,40 Q55,25 70,25 Z" />
+
+    <!-- Motor head highlight -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M75,30 L125,30 Q135,30 135,40 L135,50 L65,50 L65,40 Q65,30 75,30 Z" />
+
+    <!-- Hinge/pivot area -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M55,70 L45,70 L45,90 Q45,100 55,100 L55,85 Z" />
+
+    <!-- Speed control knob -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M125,55 m-8,0 a8,8 0,1 1,16 0 a8,8 0,1 1,-16 0" />
+
+    <!-- Knob indicator -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M125,50 L125,53"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+
+    <!-- Beater attachment -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M100,85 L100,105 M95,95 L105,95 M93,105 L107,105"
+        android:strokeColor="#757575"
+        android:strokeWidth="3" />
+
+    <!-- Brand badge area -->
+    <path
+        android:fillColor="#FFCDD2"
+        android:pathData="M80,60 L105,60 L105,70 L80,70 Z" />
+</vector>

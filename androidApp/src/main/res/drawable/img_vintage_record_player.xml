@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- Base/Body -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M20,60 L180,60 L180,130 L20,130 Z"/>
+
+    <!-- Platter (turntable) -->
+    <path
+        android:fillColor="#2C2C2C"
+        android:pathData="M100,95 m-35,0 a35,35 0,1,1 70,0 a35,35 0,1,1 -70,0"/>
+
+    <!-- Center spindle -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M100,95 m-5,0 a5,5 0,1,1 10,0 a5,5 0,1,1 -10,0"/>
+
+    <!-- Vinyl record -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M100,95 m-30,0 a30,30 0,1,1 60,0 a30,30 0,1,1 -60,0"/>
+
+    <!-- Record label -->
+    <path
+        android:fillColor="#8B0000"
+        android:pathData="M100,95 m-12,0 a12,12 0,1,1 24,0 a12,12 0,1,1 -24,0"/>
+
+    <!-- Tonearm base -->
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M150,95 m-8,0 a8,8 0,1,1 16,0 a8,8 0,1,1 -16,0"/>
+
+    <!-- Tonearm -->
+    <path
+        android:strokeColor="#696969"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M150,95 L115,105"/>
+
+    <!-- Tonearm head/cartridge -->
+    <path
+        android:fillColor="#4A4A4A"
+        android:pathData="M112,103 L118,107 L115,105 Z"/>
+
+    <!-- Control knobs -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M40,110 m-6,0 a6,6 0,1,1 12,0 a6,6 0,1,1 -12,0"/>
+
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M60,110 m-6,0 a6,6 0,1,1 12,0 a6,6 0,1,1 -12,0"/>
+
+    <!-- Vintage badge/label -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M40,75 L70,75 L70,85 L40,85 Z"/>
+
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M42,77 L68,77 L68,83 L42,83 Z"/>
+</vector>

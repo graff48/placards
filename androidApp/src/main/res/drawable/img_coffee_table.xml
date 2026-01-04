@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- Table top -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M20,50 L180,50 L170,65 L30,65 Z" />
+
+    <!-- Table top surface highlight -->
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M25,50 L175,50 L170,55 L30,55 Z" />
+
+    <!-- Left front leg -->
+    <path
+        android:fillColor="#6B3510"
+        android:pathData="M35,65 L45,65 L45,130 L35,130 Z" />
+
+    <!-- Right front leg -->
+    <path
+        android:fillColor="#6B3510"
+        android:pathData="M155,65 L165,65 L165,130 L155,130 Z" />
+
+    <!-- Left back leg -->
+    <path
+        android:fillColor="#5D2E0C"
+        android:pathData="M50,65 L58,65 L58,125 L50,125 Z" />
+
+    <!-- Right back leg -->
+    <path
+        android:fillColor="#5D2E0C"
+        android:pathData="M142,65 L150,65 L150,125 L142,125 Z" />
+
+    <!-- Shelf/lower surface -->
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M45,95 L155,95 L155,100 L45,100 Z" />
+
+    <!-- Wood grain details on top -->
+    <path
+        android:strokeColor="#6B3510"
+        android:strokeWidth="1"
+        android:pathData="M40,55 Q100,52 160,55" />
+    <path
+        android:strokeColor="#6B3510"
+        android:strokeWidth="1"
+        android:pathData="M45,60 Q100,58 155,60" />
+</vector>

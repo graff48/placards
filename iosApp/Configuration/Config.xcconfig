@@ -1,0 +1,13 @@
+// Configuration settings for the iOS app
+
+// Path to the shared framework (x64 first for Intel Macs)
+FRAMEWORK_SEARCH_PATHS = $(inherited) "$(SRCROOT)/../shared/build/bin/iosX64/debugFramework" "$(SRCROOT)/../shared/build/bin/iosSimulatorArm64/debugFramework" "$(SRCROOT)/../shared/build/bin/iosArm64/debugFramework"
+
+// Other linker flags
+OTHER_LDFLAGS = $(inherited) -framework shared
+
+// Enable modules
+CLANG_ENABLE_MODULES = YES
+
+// Swift settings
+SWIFT_VERSION = 5.0
